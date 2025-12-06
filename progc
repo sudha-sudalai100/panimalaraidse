@@ -1,0 +1,37 @@
+$ git init  //Initialize empty Git repository in C:/Users/abcd/.git/
+$ git version ‘/git version 2.47.1.windows.1
+$ git config --global user.name "23ES1114"
+$ git config --global user.mail “innovativepractice966@gmail.com”
+$ cd git  //open C drive, where git directory already created
+
+$ git clone https://github.com/23ES1114/remote.git Cloning into 'remote'...
+remote: Enumerating objects: 3, done. remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0) Receiving objects: 100% (3/3), done.
+
+$ dir
+remote
+$ cd remote
+
+$ dir	//Notice a file “HELLO.txt” in remote repository is copied in local repository
+HELLO.txt
+
+Now create a file called WELCOME.txt in the local Git repository
+$ dir
+HELLO WELCOME.txt
+
+$ git fetch	// it downloads commits, files from a remote repository to local repository
+
+$ git status  //provides a summary of the current state of your Git repository.
+
+output
+On branch main
+Your branch is up to date with 'origin/main'. Untracked files:
+(use "git add <file>..." to include in what will be committed)
+WELCOME.txt
+nothing added to commit but untracked files present (use "git add" to track)
+
+
+$ git add WELCOME.txt //adds new files in your working directory to the Git staging area.
+
+$ git commit -m "save"  //you can use any word instead of sav
+
